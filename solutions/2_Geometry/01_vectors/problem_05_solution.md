@@ -1,15 +1,21 @@
 ## Question
 
-For $u=(1,1,0)$ and $v=(1,0,1)$, predict the angle type from the dot product, compute the angle, and compare.
+Given $u=(1,1,0)$ and $v=(1,0,1)$:
+
+1. Use the sign of $u\cdot v$ to predict the type of angle.
+2. Compute the angle.
+3. Compare the result with the prediction.
 
 ## Solution
 
-Since
+**1. Prediction.** The dot product is
 
-$$u\cdot v=1>0,$$
+$$u\cdot v=1\cdot1+1\cdot0+0\cdot1=1>0.$$
 
-the angle should be acute. Both norms equal $\sqrt2$, so
+A positive dot product means $\cos\theta>0$, so the angle is **acute** ($0^\circ<\theta<90^\circ$).
 
-$$\cos\theta=\frac{u\cdot v}{\|u\|\|v\|}=\frac{1}{2}.$$
+**2. Computation.** The lengths are $\|u\|=\sqrt{1+1+0}=\sqrt2$ and $\|v\|=\sqrt{1+0+1}=\sqrt2$, so
 
-Therefore $\theta=\arccos(1/2)=\pi/3=60^\circ$. This is acute, agreeing with the qualitative prediction.
+$$\cos\theta=\frac{u\cdot v}{\|u\|\,\|v\|}=\frac{1}{\sqrt2\cdot\sqrt2}=\frac12\quad\Longrightarrow\quad\theta=\arccos\frac12=60^\circ=\frac{\pi}{3}.$$
+
+**3. Comparison.** $60^\circ$ is an acute angle, which agrees with the prediction from the sign of $u\cdot v$.
