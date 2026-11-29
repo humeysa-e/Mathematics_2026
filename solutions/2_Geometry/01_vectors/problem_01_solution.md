@@ -6,7 +6,7 @@ For $u=(2,-1,3)$ and $v=(-1,4,2)$, compute $u+v$, $u-v$, and $3u-2v$; verify $(u
 
 Vector operations are performed coordinate by coordinate:
 
-$$u+v=(1,3,5),\qquad u-v=(3,-5,1),$$
+$$u+v=(2-1,\,-1+4,\,3+2)=(1,3,5),\qquad u-v=(2+1,\,-1-4,\,3-2)=(3,-5,1),$$
 
 $$3u-2v=(6,-3,9)-(-2,8,4)=(8,-11,5).$$
 
