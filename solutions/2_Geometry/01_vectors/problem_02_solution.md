@@ -1,19 +1,24 @@
 ## Question
 
-For $A=(1,2,3)$ and $B=(4,-2,6)$, construct $\overrightarrow{AB}$, compute its length and the point distance, and explain why the results agree.
+The points are $A=(1,2,3)$ and $B=(4,-2,6)$.
+
+1. Construct $\overrightarrow{AB}$.
+2. Compute its length.
+3. Compute the distance between the points using the coordinate formula.
+4. Explain why both calculations give the same result.
 
 ## Solution
 
-The displacement from $A$ to $B$ is
+**1. The vector $\overrightarrow{AB}$.** It is "end minus start":
 
-$$\overrightarrow{AB}=B-A=(3,-4,3).$$
+$$\overrightarrow{AB}=B-A=(4-1,\,-2-2,\,6-3)=(3,-4,3).$$
 
-Its length is
+**2. Its length.**
 
-$$\|\overrightarrow{AB}\|=\sqrt{3^2+(-4)^2+3^2}=\sqrt{34}.$$
+$$\|\overrightarrow{AB}\|=\sqrt{3^2+(-4)^2+3^2}=\sqrt{9+16+9}=\sqrt{34}.$$
 
-The coordinate distance formula independently gives
+**3. Distance by the coordinate formula.**
 
-$$d(A,B)=\sqrt{(4-1)^2+(-2-2)^2+(6-3)^2}=\sqrt{34}.$$
+$$d(A,B)=\sqrt{(4-1)^2+(-2-2)^2+(6-3)^2}=\sqrt{9+16+9}=\sqrt{34}.$$
 
-These agree because Euclidean distance is defined as the length of the displacement vector joining the two points.
+**4. Why the results are equal.** The coordinates of $\overrightarrow{AB}$ are exactly the differences $B_i-A_i$ that appear under the square root in the distance formula. So the distance formula is simply the length of the difference vector.
