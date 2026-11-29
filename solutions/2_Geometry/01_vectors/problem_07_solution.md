@@ -1,13 +1,17 @@
 ## Question
 
-For $u=(1,2,3)$, $v=(2,4,6)$, and $w=(0,1,1)$, identify a relation between $u,v$ and decide whether all three can be linearly independent.
+Given $u=(1,2,3)$, $v=(2,4,6)$, $w=(0,1,1)$. Identify a specific relation between $u$ and $v$, decide whether the three vectors can be linearly independent, and explain why no long calculation is needed.
 
 ## Solution
 
-Coordinate comparison immediately shows
+Compare the coordinates of $u$ and $v$:
 
-$$v=2u,$$
+$$v=(2,4,6)=2\,(1,2,3)=2u.$$
 
-or equivalently $2u-v+0w=0$. This is a nontrivial linear relation, so the set $\{u,v,w\}$ is linearly dependent regardless of $w$.
+So $v$ is a multiple of $u$ (they are parallel). This gives a nontrivial linear relation:
 
-No determinant or row reduction is needed: two proportional vectors already supply a dependence relation for the whole set.
+$$2u-v+0\cdot w=(0,0,0),$$
+
+with coefficients $2,-1,0$ that are not all zero. Hence $u,v,w$ are **linearly dependent** and cannot be linearly independent.
+
+No long calculation (such as a determinant or row reduction) is needed, because if two vectors in a set are parallel, the set is automatically dependent, whatever the third vector is.
