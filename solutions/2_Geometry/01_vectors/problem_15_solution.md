@@ -1,23 +1,27 @@
 ## Question
 
-For $a=(1,2,1)$, $b=(2,4,2)$, and $c=(2,0,3)$, compute the cosine for every pair, order the pairwise angles, and explain the value for $a,b$.
+Given $a=(1,2,1)$, $b=(2,4,2)$, $c=(2,0,3)$. For each pair compute $\dfrac{u\cdot v}{\|u\|\,\|v\|}$, order the pairs by increasing angle, and explain why for $a$ and $b$ the value is $1$ even though the lengths differ.
 
 ## Solution
 
-For the first pair, $b=2a$, and
+Lengths:
 
-$$\frac{a\cdot b}{\|a\|\|b\|}=\frac{12}{\sqrt6\sqrt{24}}=1.$$
+$$\|a\|=\sqrt{1+4+1}=\sqrt6,\qquad \|b\|=\sqrt{4+16+4}=2\sqrt6,\qquad \|c\|=\sqrt{4+0+9}=\sqrt{13}.$$
 
-This value is one because multiplying by a positive scalar changes length but not direction, so the angle between $a$ and $b$ is zero.
+Pair $(a,b)$: $a\cdot b=2+8+2=12$, so
 
-For the pair $a,c$,
+$$\cos\theta_{ab}=\frac{12}{\sqrt6\cdot2\sqrt6}=\frac{12}{12}=1\quad\Longrightarrow\quad\theta_{ab}=0^\circ.$$
 
-$$\frac{a\cdot c}{\|a\|\|c\|}=\frac{5}{\sqrt6\sqrt{13}}=\frac5{\sqrt{78}}.$$
+Pair $(a,c)$: $a\cdot c=2+0+3=5$, so
 
-For the remaining pair,
+$$\cos\theta_{ac}=\frac{5}{\sqrt6\cdot\sqrt{13}}=\frac{5}{\sqrt{78}}\approx0.566\quad\Longrightarrow\quad\theta_{ac}\approx55.5^\circ.$$
 
-$$\frac{b\cdot c}{\|b\|\|c\|}=\frac{10}{\sqrt{24}\sqrt{13}}=\frac5{\sqrt{78}}.$$
+Pair $(b,c)$: $b\cdot c=4+0+6=10$, so
 
-Because cosine decreases as the angle increases on $[0,\pi]$, the increasing-angle order is
+$$\cos\theta_{bc}=\frac{10}{2\sqrt6\cdot\sqrt{13}}=\frac{5}{\sqrt{78}}\approx0.566\quad\Longrightarrow\quad\theta_{bc}\approx55.5^\circ.$$
 
-$$(a,b)\quad\text{first},\qquad (a,c)=(b,c)\quad\text{tied afterward}.$$
+A larger cosine means a smaller angle, so the order by increasing angle is
+
+$$(a,b)\ <\ (a,c)=(b,c).$$
+
+For $a$ and $b$ the value is $1$ because $b=2a$: the vectors have the same direction and differ only in length. The cosine formula divides by both lengths, so it measures only direction, and the length cancels out. This is also why $(a,c)$ and $(b,c)$ give the same value.
