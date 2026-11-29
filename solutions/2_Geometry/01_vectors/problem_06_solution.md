@@ -1,19 +1,23 @@
 ## Question
 
-Project $u=(4,2)$ onto $v=(1,1)$, compute the residual $r$, verify $r\cdot v=0$, and explain the result geometrically.
+Find the projection of $u=(4,2)$ onto the direction $v=(1,1)$. Then compute $r=u-\mathrm{proj}_v\,u$ and verify that $r\cdot v=0$. Explain this geometrically.
 
 ## Solution
 
-Using the projection formula,
+The projection formula is
 
-$$\operatorname{proj}_v u=\frac{u\cdot v}{v\cdot v}v=\frac{6}{2}(1,1)=(3,3).$$
+$$\mathrm{proj}_v\,u=\frac{u\cdot v}{v\cdot v}\,v.$$
 
-Thus
+We have $u\cdot v=4+2=6$ and $v\cdot v=1+1=2$, so
 
-$$r=u-\operatorname{proj}_v u=(4,2)-(3,3)=(1,-1),$$
+$$\mathrm{proj}_v\,u=\frac{6}{2}(1,1)=(3,3).$$
 
-and the requested calculation is
+The perpendicular component is
 
-$$r\cdot v=(1,-1)\cdot(1,1)=1-1=0.$$
+$$r=u-\mathrm{proj}_v\,u=(4,2)-(3,3)=(1,-1).$$
 
-The projection $(3,3)$ is parallel to $v$, so it is the component of $u$ in the projection direction. Subtracting this parallel component leaves the perpendicular component $r$. The zero dot product verifies geometrically that $r$ is perpendicular to the direction $v$.
+Check:
+
+$$r\cdot v=1\cdot1+(-1)\cdot1=0.$$
+
+Geometrically, $u$ is split into a part $(3,3)$ lying along the line of $v$ and a part $r=(1,-1)$ perpendicular to that line, so that $u=(3,3)+(1,-1)$. The projection is the "shadow" of $u$ on the line spanned by $v$.
