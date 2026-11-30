@@ -69,7 +69,7 @@ The scales differ: at height $c$ the cross-section extends $\frac{|c|}{2}$ in th
 
 **6. Identification and sketch.** The surface is an **elliptic cone** with its vertex at the origin and two nappes (upper and lower). Its horizontal sections are ellipses with ratio $1:2$ whose size grows linearly with $|z|$.
 
-Cross-section $y=0$ (lines $z=\pm2x$, the steeper pair):
+Cross-section $y=0$ (horizontal axis $x$; lines $z=\pm2x$, the steeper pair):
 
 ```
          **       ^ z     **
@@ -89,7 +89,7 @@ Cross-section $y=0$ (lines $z=\pm2x$, the steeper pair):
          **       |       **
 ```
 
-Cross-section $x=0$ (lines $z=\pm y$, the flatter pair):
+Cross-section $x=0$ (horizontal axis $y$; lines $z=\pm y$, the flatter pair):
 
 ```
 **                ^ z              **
@@ -98,7 +98,7 @@ Cross-section $x=0$ (lines $z=\pm y$, the flatter pair):
       ****        |        ****
          ****     |     ****
             ***   |   ***
-              ****|****           x
+              ****|****           y
 -----------------*O*---------------->
               ****|****
             ***   |   ***
@@ -109,26 +109,32 @@ Cross-section $x=0$ (lines $z=\pm y$, the flatter pair):
 **                |                **
 ```
 
-Top view of the cross-sections $z=1$ (semiaxes $0.5$ and $1$) and $z=2$ (semiaxes $1$ and $2$); the ellipses are twice as long along $y$ as along $x$:
+Top view of the cross-sections $z=1$ and $z=2$, drawn to scale. For $z=1$ the semiaxes are $0.5$ along $x$ and $1$ along $y$; for $z=2$ they are $1$ along $x$ and $2$ along $y$. In both ellipses the $y$ semiaxis is twice the $x$ semiaxis (the picture is drawn with the vertical scale adjusted so that this is visible):
 
 ```
-                  ^ y
-                  |
-              *********
-             **   |   **
-            **    |    **
-           **    ***    **
-           *   ***|***   *
-           *   *  |  *   *
-           *  **  |  **  *        x
------------*--*---+---*--**--------->
-           *  **  |  **  *
-           *   *  |  *   *
-           *   ***|***   *
-           **    ***    **
-            **    |    **
-             **   |   **
-              *********
-                  |
-                  |
+               | y
+               |
+           ****O*2**
+         ***   |   ***
+       ***     |     ***
+      **       |       **
+     **        |        **
+    **      ***O*1*      **
+    *      **  |  **      *
+   **     **   |   **     **
+   *     **    |    **     *
+   *     *     |     *     * x
+---O-----O-----+-----O-----O---
+   *     *     |    0.5   1*
+   *     **    |    **     *
+   **     **   |   **     **
+    *      **  |  **      *
+    **      ***O***      **
+     **        |        **
+      **       |       **
+       ***     |     ***
+         ***   |   ***
+           ****O****
+               |
+               |
 ```
