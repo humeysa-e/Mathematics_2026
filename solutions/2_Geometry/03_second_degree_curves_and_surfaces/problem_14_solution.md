@@ -20,6 +20,46 @@ Compare $x^2+y^2=z^2$ and $x^2+y^2=4$.
 - $x=0$: $y^2=4$, i.e. $y=\pm2$, two parallel lines.
 - $y=0$: $x^2=4$, i.e. $x=\pm2$, two parallel lines.
 
-**2. Sketches.** The cone is a double cone with its vertex at the origin, two nappes (upper and lower) opening away from each other. The cylinder is a round tube of radius $2$ around the $z$-axis, extending infinitely up and down.
+**2. Sketches.** Both drawings are side views in the plane $y=0$; the full surface is this picture rotated around the $z$-axis.
+
+Cone $x^2+y^2=z^2$: two crossing lines $z=\pm x$, a double cone with its vertex at the origin.
+
+```
+**                ^ z              **
+ ****             |             ****
+    ***           |           ***
+      ****        |        ****
+         ****     |     ****
+            ***   |   ***
+              ****|****           x
+-----------------*O*---------------->
+              ****|****
+            ***   |   ***
+         ****     |     ****
+      ****        |        ****
+    ***           |           ***
+ ****             |             ****
+**                |                **
+```
+
+Cylinder $x^2+y^2=4$: two vertical lines $x=\pm2$, a tube of radius $2$.
+
+```
+       *          ^ z        *
+       *          |          *
+       *          |          *
+       *          |          *
+       *          |          *
+       *          |          *
+       *          |          *    x
+-------*----------+----------*------>
+       *          |          *
+       *          |          *
+       *          |          *
+       *          |          *
+       *          |          *
+       *          |          *
+       *          |          *
+```
 
 **3. Why $z$ matters or not.** In the cone's equation $z$ appears, so $r^2=z^2$ and the circle grows linearly with $|z|$. In the cylinder's equation $z$ does not appear, so every height $z$ is allowed with exactly the same circle $x^2+y^2=4$.
