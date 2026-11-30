@@ -21,7 +21,62 @@ Compare $z=x^2+y^2$ and $z=x^2-y^2$.
 
 **2. Sketches.**
 
-- $z=x^2+y^2$ is a **circular paraboloid**, a bowl with its lowest point at the origin, opening upward.
-- $z=x^2-y^2$ is a **hyperbolic paraboloid**, a saddle: it curves up along the $x$-direction and down along the $y$-direction, with the saddle point at the origin.
+$z=x^2+y^2$ is a **circular paraboloid**, a bowl with its lowest point at the origin. Side view (cross-section $x=0$; the cross-section $y=0$ looks the same):
+
+```
+                  ^ z
+ **               |               **
+  **              |              **
+   **             |             **
+    **            |            **
+     **           |           **
+      ***         |         ***
+        **        |        **
+         ***      |      ***
+           ****   |   ****        y
+--------------****O****------------->
+                  |
+```
+
+Top view of the horizontal cross-sections $z=1$ and $z=4$ (circles of radius $1$ and $2$):
+
+```
+                  ^ y
+                  |
+                  |
+           ***************
+         ***      |      ***
+       ***    *********    ***
+       *     **   |   **     *    x
+-------*----**----+----**----*------>
+       *     **   |   **     *
+       ***    *********    ***
+         ***      |      ***
+           ***************
+                  |
+                  |
+                  |
+```
+
+$z=x^2-y^2$ is a **hyperbolic paraboloid**, a saddle. Side view with both cross-sections in one picture: the upward parabola is $y=0$ ($z=x^2$), the downward parabola is $x=0$ ($z=-y^2$), and they meet at the saddle point $(0,0,0)$:
+
+```
+ *                ^ z              *
+ **               |               **
+   **             |             **
+    **            |            **
+     ***          |          ***
+       ***        |        ***
+         ****     |     ****
+            *************         x/y
+------------******O******----------->
+         ****     |     ****
+       ***        |        ***
+     ***          |          ***
+    **            |            **
+   **             |             **
+ **               |               **
+ *                |                *
+```
 
 The main difference is the sign: with $+y^2$ both parabolas open the same way (bowl); with $-y^2$ they open in opposite ways (saddle).
