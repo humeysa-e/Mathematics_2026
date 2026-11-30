@@ -17,12 +17,103 @@ $$x^2+y^2=9,\qquad \frac{x^2}{16}+\frac{y^2}{9}=1,\qquad y^2=8x,\qquad \frac{x^2
 - $y^2=8x$ is a **parabola** with vertex $(0,0)$, axis of symmetry the $x$-axis, opening to the right. Writing it as $y^2=4px$ gives $p=2$, so the focus is $(2,0)$ and the directrix is $x=-2$.
 - $\dfrac{x^2}{9}-\dfrac{y^2}{4}=1$ is a **hyperbola** with center $(0,0)$, vertices $(\pm3,0)$, and asymptotes $y=\pm\frac23x$; its two branches open left and right.
 
-**2. Sketches.**
+**2. Sketches.** In the drawings, `O` marks the important points, `F` the focus, `:` the directrix and `.` the asymptotes.
 
-- Circle: draw a round curve through $(\pm3,0)$ and $(0,\pm3)$.
-- Ellipse: draw an oval through $(\pm4,0)$ and $(0,\pm3)$, wider than it is tall.
-- Parabola: draw a curve starting at the origin and opening to the right, passing through $(2,\pm4)$.
-- Hyperbola: draw the asymptote lines $y=\pm\frac23x$, then two branches starting at $(\pm3,0)$ and bending toward these lines.
+Circle $x^2+y^2=9$:
+
+```
+                    ^ y
+                    |
+                    |
+                    |
+               *****O*3***
+            ****    |    ****
+          ***       |       ***
+         **         |         **
+        **          |          **
+        *           |           *     x
+--------O-----------+-----------O------->
+       -3           |          3*
+        **          |          **
+         **         |         **
+          ***       |       ***
+            ****    |    ****
+               *****O*-3**
+                    |
+                    |
+                    |
+                    |
+```
+
+Ellipse $\frac{x^2}{16}+\frac{y^2}{9}=1$:
+
+```
+                        ^ y
+                        |
+                  ******O*3****
+             *****      |     ******
+           ***          |          ***
+         ***            |            ***
+         *              |              *
+        *               |              **     x
+--------O---------------+---------------O------->
+       -4               |              4*
+         *              |              *
+         ***            |            ***
+           ***          |          ***
+             *****      |     ******
+                  ******O*-3***
+                        |
+                        |
+```
+
+Parabola $y^2=8x$:
+
+```
+    :       ^ y                          ****
+    :x=-2 (directrix)              *******
+    :       |                 ******
+    :       |             *****
+    :       |         *****
+    :       |      *O*(2,4)
+    :       |   ***
+    :       | ***
+    :       |**
+    :       **                                x
+------------O-------F--------------------------->
+    :       V(0,0)     F(2,0)
+    :       |**
+    :       | ***
+    :       |   ***
+    :       |      *O*(2,-4)
+    :       |         *****
+    :       |             *****
+    :       |                 ******
+    :       |                      *******
+    :       |                            ****
+```
+
+Hyperbola $\frac{x^2}{9}-\frac{y^2}{4}=1$:
+
+```
+         ***.                 ^ y               .***
+           ***..              |              ..***
+             ***..            |            ..***
+               ** ..          |          .. **
+                *** ..        |        .. ***
+                  **  ..      |      ..  **
+                   **   ...   |   ...   **
+                    **     .. | ..     **                 x
+---------------------O-------.+.-------O-------------------->
+                    -3     .. | ..    3**
+                   **   ...   |   ...   **
+                  **  ..      |      ..  **
+                *** ..        |        .. ***
+               ** ..          |          .. **
+             ***..            |            ..***
+           ***..              |              ..***
+         ***.                 |                 .***
+```
 
 **3. Recognizing the type.**
 
