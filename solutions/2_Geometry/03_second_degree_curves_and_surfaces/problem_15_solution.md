@@ -30,7 +30,29 @@ $$\frac{(x-1)^2}{9}+\frac{(y+2)^2}{4}=1.$$
 
 **2. Curve and features.** This is an **ellipse** with center $(1,-2)$, semiaxis $3$ along $x$ and $2$ along $y$. Vertices: $(4,-2)$ and $(-2,-2)$. Co-vertices: $(1,0)$ and $(1,-4)$. Check on $(4,-2)$: $64+36-32-72+4=0$.
 
-**3. Sketch.** Draw an oval centered at $(1,-2)$, wider than it is tall, through the four points above.
+**3. Sketch of the ellipse.** `O` marks the vertices and co-vertices.
+
+```
+                    ^ y
+                    |
+                    |
+                    |
+                    |     (1,0)               x
+--------------------****O****------------------->
+                *****       *****
+              ***   |           ***
+             **     |             **
+            **      |            (4,-2)
+            O       |               O
+         (-2,-2)    |     center (1,-2)
+            **      |              **
+             ***    |            ***
+               ***  |          ***
+                 *******O*******
+                    |     (1,-4)
+                    |
+                    |
+```
 
 **4. Cross-sections $z=c$ of the second equation.** We get $4x^2+y^2=c^2$. For $c\neq0$:
 
@@ -45,4 +67,68 @@ an ellipse with semiaxes $\frac{|c|}{2}$ along $x$ and $|c|$ along $y$. For $c=0
 
 The scales differ: at height $c$ the cross-section extends $\frac{|c|}{2}$ in the $x$ direction but $|c|$ in the $y$ direction, so the ellipses are twice as long in $y$ as in $x$, with the same ratio at every height.
 
-**6. Identification and sketch.** The surface is an **elliptic cone** with its vertex at the origin and two nappes (upper and lower). Its horizontal sections are ellipses with ratio $1:2$ whose size grows linearly with $|z|$. Draw a double cone whose cross-sections are flattened ellipses, wider along the $y$-axis.
+**6. Identification and sketch.** The surface is an **elliptic cone** with its vertex at the origin and two nappes (upper and lower). Its horizontal sections are ellipses with ratio $1:2$ whose size grows linearly with $|z|$.
+
+Cross-section $y=0$ (lines $z=\pm2x$, the steeper pair):
+
+```
+         **       ^ z     **
+          **      |      **
+           **     |     **
+            **    |    **
+              **  |  **
+               ** | **
+                **|**             x
+-----------------*O*---------------->
+                **|**
+               ** | **
+              **  |  **
+            **    |    **
+           **     |     **
+          **      |      **
+         **       |       **
+```
+
+Cross-section $x=0$ (lines $z=\pm y$, the flatter pair):
+
+```
+**                ^ z              **
+ ****             |             ****
+    ***           |           ***
+      ****        |        ****
+         ****     |     ****
+            ***   |   ***
+              ****|****           x
+-----------------*O*---------------->
+              ****|****
+            ***   |   ***
+         ****     |     ****
+      ****        |        ****
+    ***           |           ***
+ ****             |             ****
+**                |                **
+```
+
+Top view of the cross-sections $z=1$ (semiaxes $0.5$ and $1$) and $z=2$ (semiaxes $1$ and $2$); the ellipses are twice as long along $y$ as along $x$:
+
+```
+                  ^ y
+                  |
+              *********
+             **   |   **
+            **    |    **
+           **    ***    **
+           *   ***|***   *
+           *   *  |  *   *
+           *  **  |  **  *        x
+-----------*--*---+---*--**--------->
+           *  **  |  **  *
+           *   *  |  *   *
+           *   ***|***   *
+           **    ***    **
+            **    |    **
+             **   |   **
+              *********
+                  |
+                  |
+```
