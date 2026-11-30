@@ -20,6 +20,46 @@ For $|c|<1$ there are no points at all.
 
 **2. Difference.** The first surface is a **hyperboloid of one sheet**: one connected surface with a "waist" of radius $1$ at $z=0$ that widens upward and downward. The second is a **hyperboloid of two sheets**: two separate bowls, one above $z=1$ and one below $z=-1$, with an empty gap between them.
 
-Vertical section $y=0$: the first gives $x^2-z^2=1$, a hyperbola opening along $x$; the second gives $z^2-x^2=1$, a hyperbola opening along $z$.
+**3. Sketches.** Both drawings are side views in the plane $y=0$ (the full surface is this picture rotated around the $z$-axis). `O` marks the points $(\pm1,0)$ and $(0,\pm1)$.
 
-**3. Sketches.** First: an hourglass-shaped tube, narrowest at the middle. Second: two cup shapes, one opening upward from $z=1$ and one opening downward from $z=-1$.
+One sheet, $x^2-z^2=1$: the surface has a waist at $z=0$ and widens up and down.
+
+```
+    **              ^ z            **
+     ***            |            ***
+       ***          |          ***
+         ***        |        ***
+           ***      |      ***
+             **     |     **
+              **    |    **           x
+---------------O----+----O-------------->
+              **    |    **
+             **     |     **
+           ***      |      ***
+         ***        |        ***
+       ***          |          ***
+     ***            |            ***
+    **              |              **
+```
+
+Two sheets, $z^2-x^2=1$: two separate pieces, with the gap $|z|<1$ empty.
+
+```
+                    ^ z
+     ***            |            ***
+       ***          |          ***
+         ***        |        ***
+            ***     |     ***
+              ***** | *****
+                  **O**
+                    |                 x
+--------------------+------------------->
+                    |
+                  **O**
+              ***** | *****
+            ***     |     ***
+         ***        |        ***
+       ***          |          ***
+     ***            |            ***
+                    |
+```
