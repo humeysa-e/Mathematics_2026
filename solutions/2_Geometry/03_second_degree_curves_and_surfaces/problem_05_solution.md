@@ -15,7 +15,29 @@ Given $\dfrac{x^2}{16}-\dfrac{y^2}{9}=1$:
 
 $$\frac{x^2}{16}-\frac{y^2}{9}=0\quad\Longrightarrow\quad y=\pm\frac34x.$$
 
-**3. Sketch.** Draw the lines $y=\pm\frac34x$, then two branches starting at $(\pm4,0)$, opening left and right, and bending closer and closer to the lines.
+**3. Sketch.** `O` marks the vertices $(\pm4,0)$ and the dotted lines `.` are the asymptotes $y=\pm\frac34x$.
+
+```
+       ***..                    ^ y                  ..***
+         ***...                 |                 ...***
+           *** ..               |               .. ***
+             *** ...            |            ... ***
+               *** ...          |          ... ***
+                 **   ..        |        ..   **
+                   **   ...     |     ...   **
+                    **     ..   |   ..     **
+                     *       ...|...       *                  x
+---------------------O----------.----------O-------------------->
+                    -4       ...|...      4*
+                    **     ..   |   ..     **
+                   **   ...     |     ...   **
+                 **   ..        |        ..   **
+               *** ...          |          ... ***
+             *** ...            |            ... ***
+           *** ..               |               .. ***
+         ***...                 |                 ...***
+       ***..                    |                    ..***
+```
 
 **4. Why asymptotes.** Solving for $y$ gives
 
