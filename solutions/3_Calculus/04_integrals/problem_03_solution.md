@@ -1,14 +1,27 @@
 ## Question
 
-Compute $\int(2e^x+3\cos x-4\sin x)\,dx$, match each term to a known derivative, and verify the result.
+Compute
+
+$$\int\left(2e^x+3\cos x-4\sin x\right)\,dx.$$
+
+1. Match each term with a known derivative.
+2. Compute the integral.
+3. Verify the entire result with one differentiation.
 
 ## Solution
 
-We use $(e^x)'=e^x$, $(\sin x)'=\cos x$, and $(\cos x)'=-\sin x$. Therefore termwise integration gives
+**1. Known derivatives.**
 
-$$\int(2e^x+3\cos x-4\sin x)\,dx
-=2e^x+3\sin x+4\cos x+C.$$
+$$(e^x)'=e^x,\qquad (\sin x)'=\cos x,\qquad (\cos x)'=-\sin x.$$
 
-The sign in the last term is positive because differentiating $4\cos x$ produces $-4\sin x$. Differentiating the whole result checks it at once:
+So the antiderivative of $e^x$ is $e^x$, the antiderivative of $\cos x$ is $\sin x$, and the antiderivative of $\sin x$ is $-\cos x$ (because $(-\cos x)'=\sin x$).
 
-$$(2e^x+3\sin x+4\cos x+C)'=2e^x+3\cos x-4\sin x.$$
+**2. Integral.**
+
+$$\int\left(2e^x+3\cos x-4\sin x\right)dx=2e^x+3\sin x+4\cos x+C.$$
+
+**3. Verification.**
+
+$$\big(2e^x+3\sin x+4\cos x+C\big)'=2e^x+3\cos x-4\sin x.$$
+
+This is the original integrand.
