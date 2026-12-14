@@ -16,4 +16,32 @@ $$y^2=12\cdot3=36\quad\Longrightarrow\quad y=\pm6,$$
 
 so the points are $(3,6)$ and $(3,-6)$.
 
-**3. Sketch.** Draw a curve starting at the origin, opening to the right, symmetric about the $x$-axis, passing through $(3,6)$ and $(3,-6)$. Another pair of points: $x=12$ gives $y=\pm12$.
+**3. Sketch.** `V` is the vertex, `F` the focus, `O` the points $(3,\pm6)$ and `:` the directrix.
+
+```
+   :        ^ y                             ****
+   :x=-3 (directrix)                   ******
+   :        |                     ******
+   :        |                 *****
+   :        |             ****
+   :        |         ****
+   :        |      **O*(3,6)
+   :        |    ***
+   :        |  ***
+   :        |***
+   :        **
+   :        *                                   x
+------------O--------F---------------------------->
+   :        V(0,0)      F(3,0)
+   :        **
+   :        |***
+   :        |  ***
+   :        |    ***
+   :        |      **O*(3,-6)
+   :        |         ****
+   :        |             ****
+   :        |                 *****
+   :        |                     ******
+   :        |                          ******
+   :        |                               ****
+```
