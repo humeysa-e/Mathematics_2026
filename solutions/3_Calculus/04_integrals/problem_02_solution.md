@@ -1,23 +1,34 @@
 ## Question
 
-Compute $\int(2\sqrt{x}+3/x^2-x^{1/3})\,dx$, first rewriting powers and determining the original domain, then verify by differentiation.
+Compute
+
+$$\int\left(2\sqrt{x}+\frac{3}{x^2}-x^{1/3}\right)\,dx.$$
+
+1. Rewrite the terms as powers.
+2. Determine the domain of the original expression.
+3. Compute the integral.
+4. Verify the result by differentiation.
 
 ## Solution
 
-The integrand can be written as
+**1. Powers.**
 
-$$2x^{1/2}+3x^{-2}-x^{1/3}.$$
+$$2\sqrt x+\frac3{x^2}-x^{1/3}=2x^{1/2}+3x^{-2}-x^{1/3}.$$
 
-The square root requires $x\geq0$, while the term $3/x^2$ requires $x\ne0$. Their intersection is therefore $x>0$, which is the domain of the original expression.
+**2. Domain.** $\sqrt x$ requires $x\ge0$, $\frac3{x^2}$ requires $x\neq0$, and $x^{1/3}$ is used here as a power for $x\ge0$. Together the domain is $x>0$.
 
-Applying the power rule term by term,
+**3. Integral.** Using $\int x^n\,dx=\frac{x^{n+1}}{n+1}$:
 
-$$\int\left(2x^{1/2}+3x^{-2}-x^{1/3}\right)dx
-=\frac43x^{3/2}-\frac3x-\frac34x^{4/3}+C.$$
+$$\int2x^{1/2}\,dx=2\cdot\frac{x^{3/2}}{3/2}=\frac43x^{3/2},\qquad \int3x^{-2}\,dx=3\cdot\frac{x^{-1}}{-1}=-\frac3x,$$
 
-On differentiating,
+$$\int x^{1/3}\,dx=\frac{x^{4/3}}{4/3}=\frac34x^{4/3}.$$
 
-$$\left(\frac43x^{3/2}-\frac3x-\frac34x^{4/3}+C\right)'
-=2x^{1/2}+3x^{-2}-x^{1/3},$$
+Hence
 
-which recovers the integrand for $x>0$.
+$$\int\left(2\sqrt{x}+\frac{3}{x^2}-x^{1/3}\right)dx=\frac43x^{3/2}-\frac3x-\frac34x^{4/3}+C,\qquad x>0.$$
+
+**4. Verification.**
+
+$$\left(\frac43x^{3/2}-3x^{-1}-\frac34x^{4/3}\right)'=2x^{1/2}+3x^{-2}-x^{1/3}.$$
+
+This is the original expression.
