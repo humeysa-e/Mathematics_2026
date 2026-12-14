@@ -1,20 +1,20 @@
 ## Question
 
-Compute $\int xe^{x^2}\,dx$ and compare its structure with Problem 4, explaining the common substitution mechanism.
+Compute
+
+$$\int xe^{x^2}\,dx.$$
+
+1. Compare the structure with Problem 4 and explain what is common despite the different appearance of the function.
+2. Compute the integral.
 
 ## Solution
 
-As in Problem 4, the integrand is a function of an inner expression multiplied by a constant multiple of that inner expression's derivative. Here the inner expression is $x^2$, whose derivative is $2x$.
+**1. Comparison with Problem 4.** In both problems we have an inner function ($x^2+1$ there, $x^2$ here), an outer function (a power there, $e^u$ here), and the derivative of the inner function appears as a factor: $2x$ in Problem 4 and $x$ here, which is $2x$ up to the constant $\frac12$. The substitution is recognized by this **structure**, not by the type of function.
 
-Set $u=x^2$, so $du=2x\,dx$ and $x\,dx=\tfrac12du$. Then
+**2. Computation.** Let $u=x^2$, so $du=2x\,dx$ and $x\,dx=\frac12du$:
 
-$$\int xe^{x^2}\,dx=\frac12\int e^u\,du
-=\frac12e^u+C
-=\frac12e^{x^2}+C.$$
+$$\int xe^{x^2}\,dx=\frac12\int e^u\,du=\frac12e^u+C=\frac12e^{x^2}+C.$$
 
-The differentiation check is
+Verification:
 
-$$\frac{d}{dx}\left(\frac12e^{x^2}+C\right)
-=\frac12e^{x^2}(2x)=xe^{x^2},$$
-
-so the antiderivative is correct. The outer functions differ between Problems 4 and 5, but the shared structure is an outer function evaluated at an inner function together with the inner derivative, which permits substitution.
+$$\left(\frac12e^{x^2}\right)'=\frac12e^{x^2}\cdot2x=xe^{x^2}.$$
